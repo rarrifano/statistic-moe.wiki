@@ -1,0 +1,2 @@
+# Branches
+O gerenciamento de branches é simples, apenas existem duas, testing onde adicionamos novas features e corrigimos os códigos, e a Master que é nosso projeto em produção que só é aprovado após pelo menos uma revisão.
